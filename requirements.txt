@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+PyPDF2
+pdfplumber
+streamlit
+deep-translator
+groq
+pypdf
